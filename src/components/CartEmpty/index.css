@@ -1,0 +1,99 @@
+.empty-cart-container {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.empty-cart-image {
+  width: 320px;
+  max-width: 100%;
+  margin-bottom: 30px;
+}
+
+.empty-cart-heading {
+  font-size: 32px;
+  font-weight: 600;
+  color: #183b56;
+  margin-bottom: 20px;
+}
+
+.empty-cart-description {
+  font-size: 18px;
+  color: #64748b;
+  max-width: 420px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.order-btn {
+  background-color: #f7931e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background-color: #e68200;
+}
+
+.order-btn:focus {
+  outline: none;
+}
+
+/* ======================
+   DARK MODE
+====================== */
+
+.dark-theme .empty-cart-container {
+  background-color: #0f172a;
+}
+
+.dark-theme .empty-cart-heading {
+  color: #ffffff;
+}
+
+.dark-theme .empty-cart-description {
+  color: #cbd5e1;
+}
+
+.dark-theme .order-btn {
+  background-color: #f7931e;
+  color: #ffffff;
+}
+
+.dark-theme .order-btn:hover {
+  background-color: #e68200;
+}
+
+/* ======================
+   MOBILE
+====================== */
+
+@media screen and (max-width: 768px) {
+  .empty-cart-image {
+    width: 220px;
+  }
+
+  .empty-cart-heading {
+    font-size: 24px;
+  }
+
+  .empty-cart-description {
+    font-size: 15px;
+    width: 90%;
+  }
+
+  .order-btn {
+    width: 160px;
+    padding: 10px 0;
+    font-size: 14px;
+  }
+}

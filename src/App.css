@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: #ffffff;
+}
+
+.light-theme {
+  background: #ffffff;
+  color: #183b56;
+  min-height: 100vh;
+}
+
+.dark-theme {
+  background: #121212;
+  color: #ffffff;
+  min-height: 100vh;
+  transition: 0.3s;
+}
+
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme p,
+.dark-theme span,
+.dark-theme label {
+  color: #ffffff;
+}
+
+.dark-theme .restaurant-card,
+.dark-theme .cart-container,
+.dark-theme .restaurant-details-container,
+.dark-theme .offer-card,
+.dark-theme .footer {
+  background: #1f1f1f;
+}
+
+.dark-theme input,
+.dark-theme select {
+  background: #2b2b2b;
+  color: white;
+}
+
+.dark-theme button {
+  transition: 0.3s;
+}

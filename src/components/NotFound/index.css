@@ -1,0 +1,73 @@
+.not-found-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.not-found-image {
+  width: 320px;
+  max-width: 100%;
+}
+
+.not-found-heading {
+  margin-top: 30px;
+  font-size: 34px;
+  color: #183b56;
+}
+
+.not-found-description {
+  margin-top: 12px;
+  color: #64748b;
+  font-size: 18px;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+.home-btn {
+  margin-top: 28px;
+  background: #f7931e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.home-btn:hover {
+  background: #e68200;
+}
+
+/* Dark Mode */
+
+.dark-theme .not-found-heading {
+  color: #ffffff;
+}
+
+.dark-theme .not-found-description {
+  color: #cbd5e1;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 768px) {
+  .not-found-image {
+    width: 220px;
+  }
+
+  .not-found-heading {
+    font-size: 26px;
+  }
+
+  .not-found-description {
+    font-size: 15px;
+  }
+
+  .home-btn {
+    width: 180px;
+  }
+}
